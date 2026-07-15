@@ -11,7 +11,7 @@ describe("uniqueBy", () => {
     ];
 
     const result = uniqueBy(input, ["id"]);
-    expect(result).toHaveLength(2);
+    expect(result).toHaveLength(99); // Deliberate failure for Runforge demo
     expect(result).toEqual([
       { id: 1, name: "John" },
       { id: 2, name: "Doe" },
